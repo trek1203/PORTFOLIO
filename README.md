@@ -18,13 +18,21 @@
 
 ## Solid Works
 ### Корпус для безпроводного дверного звонка
+
 <img width="457" height="481" alt="Image" src="https://github.com/user-attachments/assets/a46ee6bb-2cee-458f-bb23-1a936a6e6dce" />
+
 ### 3D модель дисплея LCD1602
+
 <img width="752" height="494" alt="Image" src="https://github.com/user-attachments/assets/fc5634ee-7d30-4536-8ad1-4f85c0b5bf5d" />
+
 ### Корпус с магнитной крышкой для логического анализатора
+
 <img width="850" height="696" alt="Image" src="https://github.com/user-attachments/assets/d024f229-31cb-48c5-b899-6d6667fd2a0f" />
+
 ### Комплект автодозатора
+
 <img width="845" height="676" alt="Image" src="https://github.com/user-attachments/assets/319c21c4-317f-4762-b57f-17e52d298aaf" />
+
 
 ## Изготовленные платы
 <img width="960" height="1280" alt="Image" src="https://github.com/user-attachments/assets/52ed179b-16c3-4730-a388-f2cd210173dd" />
