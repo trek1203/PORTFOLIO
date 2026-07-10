@@ -4,12 +4,6 @@
 <img width="1280" height="960" alt="Image" src="https://github.com/user-attachments/assets/48057d9a-0cc9-41d6-83ea-1cc7f5ce32da" />
 <img width="1280" height="960" alt="Image" src="https://github.com/user-attachments/assets/44818154-660f-41bc-a644-4c609f3bdd49" />
 
-## Фотографии работ в Solid Works
-<img width="845" height="676" alt="Image" src="https://github.com/user-attachments/assets/319c21c4-317f-4762-b57f-17e52d298aaf" />
-<img width="850" height="696" alt="Image" src="https://github.com/user-attachments/assets/d024f229-31cb-48c5-b899-6d6667fd2a0f" />
-<img width="752" height="494" alt="Image" src="https://github.com/user-attachments/assets/fc5634ee-7d30-4536-8ad1-4f85c0b5bf5d" />
-<img width="457" height="481" alt="Image" src="https://github.com/user-attachments/assets/a46ee6bb-2cee-458f-bb23-1a936a6e6dce" />
-
 ## Фотографии работ в Altium Designer
 ### Умный счётчик электроэнергии
 <img width="2152" height="1557" alt="Image" src="https://github.com/user-attachments/assets/cce5b427-ece8-4729-bb56-22e1ecd322c0" />
@@ -31,3 +25,7 @@
 <img width="850" height="696" alt="Image" src="https://github.com/user-attachments/assets/d024f229-31cb-48c5-b899-6d6667fd2a0f" />
 ### Комплект автодозатора
 <img width="845" height="676" alt="Image" src="https://github.com/user-attachments/assets/319c21c4-317f-4762-b57f-17e52d298aaf" />
+
+## Изготовленные платы
+<img width="960" height="1280" alt="Image" src="https://github.com/user-attachments/assets/52ed179b-16c3-4730-a388-f2cd210173dd" />
+<img width="960" height="1280" alt="Image" src="https://github.com/user-attachments/assets/92d2a5ee-c002-427a-8601-0cea2c7b55e8" />
