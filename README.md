@@ -1,4 +1,4 @@
-# Это моё портфолио
+# Портфолио инженера-электронщика
 
 ## Фотографии домашней лаборатории
 <img width="1280" height="960" alt="Image" src="https://github.com/user-attachments/assets/48057d9a-0cc9-41d6-83ea-1cc7f5ce32da" />
@@ -51,6 +51,23 @@
 ### Схема проверочного стенда в симуляторе
 <img width="1917" height="973" alt="Screenshot 2026-12-28 221532" src="https://github.com/user-attachments/assets/5b2c1e1f-13a2-4c8c-9989-f88bf1041dc2" />
 <img width="910" height="921" alt="Screenshot 2026-12-28 214945" src="https://github.com/user-attachments/assets/621ed704-4153-436e-a6a9-70213cca5856" />
+
+## Физические устройства
+### Проверочный стенд
+<img width="960" height="1280" alt="photo_2026-12-28_22-38-47 (3)" src="https://github.com/user-attachments/assets/648bdb49-7df5-457a-805c-68991c21c8ef" />
+<img width="1280" height="960" alt="photo_2026-12-28_22-38-47 (2)" src="https://github.com/user-attachments/assets/22d87fc7-86c2-46ca-ad13-3d5872af5d59" />
+
+### Плата намоточного станка готовая и собранная на макете
+<img width="960" height="1280" alt="photo_2026-12-28_22-38-48" src="https://github.com/user-attachments/assets/f84c8cce-6da0-45ef-b49a-7977aa164e89" />
+<img width="1280" height="960" alt="photo_2026-12-28_22-38-47" src="https://github.com/user-attachments/assets/f978e4fa-0552-4548-9c1f-fcf04d1f04f5" />
+<img width="1280" height="960" alt="photo_2026-12-23_15-16-26" src="https://github.com/user-attachments/assets/c4c57a21-0bdd-4b29-bfb0-fc03666d2677" />
+<img width="960" height="1280" alt="photo_2026-12-28_22-38-48 (2)" src="https://github.com/user-attachments/assets/4f3d1f1d-3270-49ae-83b4-4a1f7dbf50b5" />
+
+### Разные собранные модули
+<img width="450" height="600" alt="portfolio-196824714" src="https://github.com/user-attachments/assets/e6d3ae50-444f-40e5-920a-d3a44078c346" />
+<img width="450" height="600" alt="portfolio-196824715" src="https://github.com/user-attachments/assets/efd15a1a-244b-449a-8268-eeaaae7a5212" />
+
+
 
 
 
