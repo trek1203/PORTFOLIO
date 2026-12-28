@@ -16,24 +16,41 @@
 <img width="923" height="638" alt="Image" src="https://github.com/user-attachments/assets/4246a376-9557-420d-b3bc-721763ef9133" />
 <img width="631" height="432" alt="Image" src="https://github.com/user-attachments/assets/b73475f1-0d95-4ea5-a860-93ce993b9391" />
 
+### Намоточный станок
+<img width="1120" height="562" alt="Screenshot 2026-12-28 212451" src="https://github.com/user-attachments/assets/5a06b6ed-8986-4104-896b-8389a4ab5dce" />
+<img width="1253" height="627" alt="Screenshot 2026-12-28 212437" src="https://github.com/user-attachments/assets/0a262b86-ce6e-4f5c-815d-f5b07ec76152" />
+<img width="1907" height="762" alt="Screenshot 2026-12-28 212406" src="https://github.com/user-attachments/assets/0e07c7ef-9c19-4528-b11c-3ebe16d22d90" />
+<img width="753" height="716" alt="Screenshot 2026-12-28 222043" src="https://github.com/user-attachments/assets/b5e81715-d3ac-46cc-bd51-92b769aa790e" />
+<img width="1063" height="645" alt="Screenshot 2026-12-28 212457" src="https://github.com/user-attachments/assets/2d371e09-a07b-4a99-8e9a-8500423b2f31" />
+
+#### Проверочный стенд
+<img width="502" height="600" alt="Screenshot 2026-12-28 212649" src="https://github.com/user-attachments/assets/da42c84a-6dac-4b1b-98d0-16ad566f6b0e" />
+<img width="718" height="613" alt="Screenshot 2026-12-28 212644" src="https://github.com/user-attachments/assets/2c376b35-9ac7-4c9b-8603-3ee6f444254b" />
+<img width="745" height="457" alt="Screenshot 2026-12-28 212612" src="https://github.com/user-attachments/assets/a5405e78-0089-4e97-b5ac-536406be40fa" />
+<img width="652" height="503" alt="Screenshot 2026-12-28 212608" src="https://github.com/user-attachments/assets/fbe9794d-c84d-4a9c-98ea-547d47571e9c" />
+<img width="841" height="502" alt="Screenshot 2026-12-28 212600" src="https://github.com/user-attachments/assets/381ab7ac-8f78-4765-bfd2-4776975da5e9" />
+<img width="1146" height="800" alt="Screenshot 2026-12-28 212547" src="https://github.com/user-attachments/assets/71e92c90-68cd-4ef2-8b35-3beb867032c9" />
+<img width="1185" height="825" alt="Screenshot 2026-12-28 212538" src="https://github.com/user-attachments/assets/2de3b717-8d50-4c63-af56-9c4203ca971c" />
+
+
 ## Solid Works
-### Корпус для безпроводного дверного звонка
+### Проверочный стенд
+<img width="853" height="662" alt="Screenshot 2026-12-28 213332" src="https://github.com/user-attachments/assets/45ff8a95-a0fb-4bc7-8fb2-5d9974a5d59f" />
+<img width="868" height="652" alt="Screenshot 2026-12-28 213341" src="https://github.com/user-attachments/assets/1481e0e2-e0e1-475d-92d3-5ab45bbcbf7f" />
+<img width="840" height="752" alt="Screenshot 2026-12-28 213201" src="https://github.com/user-attachments/assets/084a04a3-97f3-4abb-8e01-c9e2a7875fe6" />
+<img width="1052" height="672" alt="Screenshot 2026-12-28 213038" src="https://github.com/user-attachments/assets/7f4430f6-7549-4040-be47-3d0c137f0c01" />
+<img width="973" height="597" alt="Screenshot 2026-12-28 213021" src="https://github.com/user-attachments/assets/fac65d3c-0dc5-42b1-b239-67d32a56ae6d" />
+<img width="813" height="726" alt="Screenshot 2026-12-28 212955" src="https://github.com/user-attachments/assets/99d84912-31a7-400b-934d-9bda7e7514b0" />
 
-<img width="457" height="481" alt="Image" src="https://github.com/user-attachments/assets/a46ee6bb-2cee-458f-bb23-1a936a6e6dce" />
+### Намоточный станок
+<img width="956" height="775" alt="Screenshot 2026-12-28 212744" src="https://github.com/user-attachments/assets/6831b660-b04b-42c6-b676-0114fa111108" />
+<img width="830" height="785" alt="Screenshot 2026-12-28 212808" src="https://github.com/user-attachments/assets/8db2a29e-977c-4082-9db4-c2620c98c073" />
+<img width="1168" height="747" alt="Screenshot 2026-12-28 212753" src="https://github.com/user-attachments/assets/e2246435-cd8c-48b2-a892-8ed9e085ca15" />
 
-### 3D модель дисплея LCD1602
-
-<img width="752" height="494" alt="Image" src="https://github.com/user-attachments/assets/fc5634ee-7d30-4536-8ad1-4f85c0b5bf5d" />
-
-### Корпус с магнитной крышкой для логического анализатора
-
-<img width="850" height="696" alt="Image" src="https://github.com/user-attachments/assets/d024f229-31cb-48c5-b899-6d6667fd2a0f" />
-
-### Комплект автодозатора
-
-<img width="845" height="676" alt="Image" src="https://github.com/user-attachments/assets/319c21c4-317f-4762-b57f-17e52d298aaf" />
+## QSpice
+### Схема проверочного стенда в симуляторе
+<img width="1917" height="973" alt="Screenshot 2026-12-28 221532" src="https://github.com/user-attachments/assets/5b2c1e1f-13a2-4c8c-9989-f88bf1041dc2" />
+<img width="910" height="921" alt="Screenshot 2026-12-28 214945" src="https://github.com/user-attachments/assets/621ed704-4153-436e-a6a9-70213cca5856" />
 
 
-## Изготовленные платы
-<img width="960" height="1280" alt="Image" src="https://github.com/user-attachments/assets/52ed179b-16c3-4730-a388-f2cd210173dd" />
-<img width="960" height="1280" alt="Image" src="https://github.com/user-attachments/assets/92d2a5ee-c002-427a-8601-0cea2c7b55e8" />
+
