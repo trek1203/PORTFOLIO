@@ -7,8 +7,8 @@
 ## Фотографии работ в Altium Designer
 ### Умный счётчик электроэнергии
 <img width="2152" height="1557" alt="Image" src="https://github.com/user-attachments/assets/cce5b427-ece8-4729-bb56-22e1ecd322c0" />
-<img width="864" height="640" alt="Image" src="https://github.com/user-attachments/assets/c9af4c75-be8c-41b0-9920-a0c1a1db3cf2" />
-<img width="702" height="563" alt="Image" src="https://github.com/user-attachments/assets/aa65b9ba-3799-46b9-9e13-dcbba173ad88" />
+<img width="864" height="640" alt="620079665-c9af4c75-be8c-41b0-9920-a0c1a1db3cf2" src="https://github.com/user-attachments/assets/918a3766-d417-4126-aa33-7f29c60966e2" />
+<img width="702" height="563" alt="620079669-aa65b9ba-3799-46b9-9e13-dcbba173ad88" src="https://github.com/user-attachments/assets/96858755-bfa8-44bc-8af8-c1c593bbaf49" />
 <img width="716" height="530" alt="Image" src="https://github.com/user-attachments/assets/f6d07831-6ea3-4dad-a989-0e27b5c75f9c" />
 
 ### Отладочная плата ESP32
